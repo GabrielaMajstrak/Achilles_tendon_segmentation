@@ -1,0 +1,23 @@
+# Deep learning
+torch
+torchvision
+segmentation-models-pytorch   # U-Net z pretrenowanymi enkoderami (ImageNet)
+timm
+
+# Augmentacja i narzędzia medyczne
+albumentations
+monai                         # metryki (Dice, HD95), RandBiasField
+
+# Wczytywanie danych
+pydicom
+SimpleITK                     # odczyt masek z ITK-SNAP (.nii.gz)
+
+# Ogólne
+numpy
+scipy
+scikit-learn                  # GroupKFold
+scikit-image                  # metody klasyczne (progowanie, region growing)
+pandas
+matplotlib
+pyyaml
+tqdm

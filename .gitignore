@@ -1,0 +1,28 @@
+# Dane (pobierane osobno - patrz README)
+DICOM.zip
+data/raw/
+data/processed/
+data/masks/*
+!data/masks/.gitkeep
+
+# Materiały z zajęć
+materials/
+
+# Wyniki, checkpointy, logi
+results/
+*.pt
+*.pth
+*.ckpt
+runs/
+wandb/
+
+# Pomocnicze podglądy (generowane skryptem)
+podglad/
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env

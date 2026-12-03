@@ -1,0 +1,32 @@
+# Konfiguracja eksperymentu. Każdy eksperyment = kopia tego pliku ze zmienionymi polami.
+
+data:
+  raw_dir: data/raw
+  masks_dir: data/masks
+  positions: [NEU_0]          # na start jedna pozycja; potem np. [NEU_0, NEU_DF, NEU_PF]
+  input_mode: 2d              # 2d | 2.5d (przekrój + 2 sąsiednie jako 3 kanały)
+  image_size: 256
+
+split:
+  n_folds: 5                  # GroupKFold po osobach
+  n_val_subjects: 1           # osoby wydzielone z treningu do walidacji (wybór epoki)
+  seed: 42
+
+model:
+  arch: unet
+  encoder: resnet34           # resnet34 | resnet50 | densenet121 ...
+  pretrained: imagenet        # none | imagenet | radimagenet
+
+augmentation:
+  preset: full                # none | geometric | full
+
+loss:
+  name: dice_ce               # dice_ce | dice | focal | tversky
+
+train:
+  epochs: 200
+  batch_size: 16
+  lr: 1.0e-4
+  early_stopping_patience: 30
+
+output_dir: results/default
